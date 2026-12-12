@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0204-count-primes](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0347-top-k-frequent-elements) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0003-longest-substring-without-repeating-characters](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0347-top-k-frequent-elements) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0347-top-k-frequent-elements) |
