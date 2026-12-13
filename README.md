@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0179-largest-number) |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0387-first-unique-character-in-a-string) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0904-fruit-into-baskets) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0003-longest-substring-without-repeating-characters](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0049-group-anagrams) |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
 | [0217-contains-duplicate](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0268-missing-number) |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
 | [0268-missing-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0268-missing-number) |
 ## Interactive
 |  |
@@ -299,4 +303,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0204-count-primes) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
