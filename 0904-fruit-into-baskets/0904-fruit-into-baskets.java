@@ -1,27 +1,23 @@
 class Solution {
     public int totalFruit(int[] fruits) {
       int low=0;
+      int high=0;
       int maxLen = 0;
       int n = fruits.length;
-    Map<Integer,Integer> freq = new HashMap<>();
-      for(int high=0;high<n;high++){
-        freq.put(fruits[high],freq.getOrDefault(fruits[high],0)+1);
-
+       Map<Integer,Integer> mp = new HashMap<>();
+      while(high<n){
+        mp.put(fruits[high],mp.getOrDefault(fruits[high],0)+1);
+      
         // shrink window if more than 2 fruit types
-        while(freq.size()>2){
-            int leftFruit = fruits[low];
-                freq.put(leftFruit, freq.get(leftFruit) - 1);
-                if (freq.get(leftFruit) == 0)
-                    freq.remove(leftFruit);
+        while(mp.size()>2){
+                mp.put(fruits[low], mp.get(fruits[low]) - 1);
+                if (mp.get(fruits[low]) == 0)
+                    mp.remove(fruits[low]);
                 low++;
-
         }
         maxLen = Math.max(maxLen, high - low + 1);
+        high++;
         }
-
         return maxLen;
-
-
-      
     }
 }
