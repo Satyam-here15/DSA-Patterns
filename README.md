@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0503-next-greater-element-ii](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0682-baseball-game) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0387-first-unique-character-in-a-string](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0525-contiguous-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0904-fruit-into-baskets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0209-minimum-size-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Depth-First Search
