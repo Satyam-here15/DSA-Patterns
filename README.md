@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1636-sort-array-by-increasing-frequency](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2364-count-number-of-bad-pairs](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2364-count-number-of-bad-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Stack
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0560-subarray-sum-equals-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0904-fruit-into-baskets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2364-count-number-of-bad-pairs](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2364-count-number-of-bad-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Queue
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0347-top-k-frequent-elements](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0387-first-unique-character-in-a-string) |
+| [2364-count-number-of-bad-pairs](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2364-count-number-of-bad-pairs) |
 ## Math
 |  |
 | ------- |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0628-maximum-product-of-three-numbers](https://github.com/Satyam-here15/DSA-Patterns/tree/master/0628-maximum-product-of-three-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1137-n-th-tribonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Satyam-here15/DSA-Patterns/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2364-count-number-of-bad-pairs](https://github.com/Satyam-here15/DSA-Patterns/tree/master/2364-count-number-of-bad-pairs) |
 ## Sorting
 |  |
 | ------- |
