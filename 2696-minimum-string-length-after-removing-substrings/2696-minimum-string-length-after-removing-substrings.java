@@ -2,8 +2,6 @@ class Solution {
     public int minLength(String s) {
         int n = s.length();
         Stack<Character> st = new Stack<>();
-        StringBuilder sb = new StringBuilder();
-
         for (int i = 0; i < n; i++) {
             char ch = s.charAt(i);
             if (!st.isEmpty() && ((st.peek() == 'A' && ch == 'B') ||  (st.peek() == 'C' && ch == 'D'))) {
