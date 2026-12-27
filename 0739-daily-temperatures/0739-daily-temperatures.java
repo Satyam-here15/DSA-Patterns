@@ -1,7 +1,4 @@
-
 // Same logic as next greater Element--------------------------------
-
-
 class Solution {
     public int[] dailyTemperatures(int[] temperatures) {
 
@@ -15,16 +12,14 @@ class Solution {
             while (!st.isEmpty() && temperatures[st.peek()] <= temperatures[i]) {
                 st.pop();
             }
-
             if (st.isEmpty()) {
                 res[i] = 0;
             } else {
                 res[i] = st.peek() - i;
             }
-
             st.push(i);
         }
-
+        
         return res;
     }
 }
